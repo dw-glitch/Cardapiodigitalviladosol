@@ -169,7 +169,7 @@ const Footer = ({ onNavigate }) => {
 
 // Info Page Component
 const InfoPage = ({ onBack, logo, pixQRCode }) => {
-  const phoneNumber = "81997858968";
+  const phoneNumber = "5581997858968";
   const pixKey = phoneNumber;
   const pixName = "Joseane pereira de melo";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=Ola%2C%20gostaria%20de%20fazer%20um%20pedido`;
